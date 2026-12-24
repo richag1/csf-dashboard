@@ -1,39 +1,39 @@
 {
   "phase": "Phase 1 \u2014 paper trading",
-  "days_live": 224,
-  "generated_at": "2026-12-23 02:03 UTC",
+  "days_live": 225,
+  "generated_at": "2026-12-24 02:22 UTC",
   "benchmark_ticker": "IWDA.L",
   "benchmark_name": "MSCI World (GBP)",
   "aggregate": {
-    "n_signals": 2551,
-    "n_open": 2551,
-    "return_pct": -11.363414347314778,
-    "alpha_pct": -6.477534300274401,
-    "win_rate": 34.10427283418267
+    "n_signals": 2566,
+    "n_open": 2566,
+    "return_pct": -12.595081839438816,
+    "alpha_pct": -9.509458300857364,
+    "win_rate": 34.255650818394386
   },
   "strategies": [
     {
       "strategy": "pead",
       "n_signals": 697,
-      "mean_return_pct": -3.1358680057388812,
-      "median_return_pct": -3.11,
-      "mean_alpha_pct": 1.835093256814921,
-      "win_rate": 38.1635581061693
+      "mean_return_pct": -3.338723098995696,
+      "median_return_pct": -2.9,
+      "mean_alpha_pct": -0.16077474892395974,
+      "win_rate": 39.59827833572454
     },
     {
       "strategy": "quality_mom",
-      "n_signals": 1849,
-      "mean_return_pct": -14.437144402379664,
-      "median_return_pct": -12.05,
-      "mean_alpha_pct": -9.580897782585183,
-      "win_rate": 32.55813953488372
+      "n_signals": 1864,
+      "mean_return_pct": -16.024495708154507,
+      "median_return_pct": -13.625,
+      "mean_alpha_pct": -12.97090128755365,
+      "win_rate": 32.242489270386265
     },
     {
       "strategy": "moonshot",
       "n_signals": 5,
-      "mean_return_pct": -21.618000000000002,
-      "median_return_pct": -1.82,
-      "mean_alpha_pct": -17.633999999999997,
+      "mean_return_pct": -24.446,
+      "median_return_pct": -8.87,
+      "mean_alpha_pct": -22.29,
       "win_rate": 40.0
     }
   ]
